@@ -1,0 +1,37 @@
+2026-05-03 05:54:31 URL:http://localhost:8765/ [12716/12716] -> "localhost:8765/index.html.tmp.tmp" [1]
+http://localhost:8765/robots.txt:
+2026-05-03 05:54:31 ERROR 404: File not found.
+2026-05-03 05:54:31 URL:http://localhost:8765/style.css [1333/1333] -> "localhost:8765/style.css.tmp.tmp" [1]
+2026-05-03 05:54:31 URL: http://localhost:8765/media/agegate_bg.jpg 200 OK
+unlink: No such file or directory
+2026-05-03 05:54:31 URL: http://localhost:8765/media/blank.gif 200 OK
+unlink: No such file or directory
+2026-05-03 05:54:31 URL: http://localhost:8765/media/enterage.gif 200 OK
+unlink: No such file or directory
+2026-05-03 05:54:31 URL: http://localhost:8765/media/enter.gif 200 OK
+unlink: No such file or directory
+2026-05-03 05:54:31 URL: http://localhost:8765/media/legal_awards.gif 200 OK
+unlink: No such file or directory
+2026-05-03 05:54:31 URL: http://localhost:8765/media/legal_psf.gif 200 OK
+unlink: No such file or directory
+2026-05-03 05:54:31 URL: http://localhost:8765/media/legal_ps2.gif 200 OK
+unlink: No such file or directory
+2026-05-03 05:54:31 URL: http://localhost:8765/media/legal_pso.gif 200 OK
+unlink: No such file or directory
+2026-05-03 05:54:31 URL: http://localhost:8765/media/legal_xbx.gif 200 OK
+unlink: No such file or directory
+2026-05-03 05:54:31 URL: http://localhost:8765/media/legal_ngc.gif 200 OK
+unlink: No such file or directory
+2026-05-03 05:54:31 URL: http://localhost:8765/media/legal_mid.gif 200 OK
+unlink: No such file or directory
+2026-05-03 05:54:31 URL: http://localhost:8765/media/legal_gspy.gif 200 OK
+unlink: No such file or directory
+2026-05-03 05:54:31 URL: http://localhost:8765/media/legal_priv.gif 200 OK
+unlink: No such file or directory
+2026-05-03 05:54:31 URL: http://localhost:8765/media/pod9.gif 200 OK
+unlink: No such file or directory
+Found no broken links.
+
+FINISHED --2026-05-03 05:54:31--
+Total wall clock time: 0.01s
+Downloaded: 2 files, 14K in 0s (194 MB/s)

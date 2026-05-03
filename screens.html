@@ -1,0 +1,108 @@
+<HTML>
+<HEAD>
+<META NAME="DCSext_a" CONTENT="Site Content Page">
+<META NAME="WT.cg_n" CONTENT="HTML">
+<META NAME="WT.cg_s" CONTENT="MortalKombatDeception Screen Shots Page">
+<META NAME="WT.sp" CONTENT="MortalKombatDeception">
+<META NAME="WT.ti" CONTENT="Mortal Kombat Deception Screen Shots Page">
+
+<TITLE>Mortal Kombat: Deception</TITLE>
+
+<meta name="Description" CONTENT="It Will Konsume You. Official Website for Mortal Kombat Deception - the Ultimate Fighting Game. Now online with all new fatalities and hara kiri moves!">
+<meta name="Keywords" CONTENT="Midway,Mortal,Kombat,Mortal Kombat,Deception,Ed Boon,Baraka,Dragon King,Revealed 09193,Mileena,Raiden,more,Scorpion,to,Sub-Zero,come,MKD,online,GameSpy,fighting,tournaments,puzzle,fatalities,character,hara kiri,backgrounds,breakable,Konquest,Chess Kombat,Puzzle Kombat,supernatural,storyline,mythology,mystique">
+<style>It Will Konsume You. Official Website for Mortal Kombat Deception - the Ultimate Fighting Game. Now online with all new fatalities and hara kiri moves!</style>
+<style type="text/css">
+A:link { text-decoration: none; font-weight: bold; color: #ff0000}
+A:visited { text-decoration: none; font-weight: bold; color: #ff0000}
+A:active { text-decoration: underline; font-weight: bold; color: #ffff00}
+A:hover { text-decoration: underline; font-weight: bold; color: #ffff00}
+.pho { font-family: arial, verdana, helvetica, sans-serif; font-size: 11px; color: #ffffff }
+</style>
+
+</HEAD>
+
+<BODY onLoad="window.focus(); window.resizeTo(751,663)" MARGINWIDTH=0 MARGINHEIGHT=0 TOPMARGIN=0 LEFTMARGIN=0 bgcolor=#000000 background="media/screens_bg.jpg" LINK="#a0b6c3" VLINK="#a0b6c3" ALINK="#a0b6c3">
+<img src="media/blank.gif" width=1 height=60 border=0><br>
+<table width=750 cellpadding=0 cellspacing=0 border=0>
+	<tr>
+	<td width=55>&nbsp;</td>
+	<td width=640><img src="" width=640 height=480 border=0></td>
+	<td width=55>&nbsp;</td>
+	</tr>
+
+	<tr>
+	<td></td>
+	<td><img src="media/blank.gif" width=1 height=15 border=0><br>
+	<table width=640 cellpadding=0 cellspacing=0 border=0>
+		<tr>
+		<td width=70>&nbsp;</td>
+		<td width=500><font class="pho">&nbsp;&nbsp;</td>
+		<td width=70>&nbsp;</td>
+		</tr>
+	</table>
+	</td>
+	<td></td>
+	</tr>	
+
+	<tr>
+	<td></td>
+	<td><table width=640 cellpadding=0 cellspacing=0 border=0>
+		<tr>
+		<td width=70>&nbsp;</td>
+		<td width=500 align=right><font class="pho">[ Screen  of 21 ]&nbsp;&nbsp;|&nbsp;&nbsp;<b><a
+		href="screens.html?pic=-1">Prev</a> &nbsp;&nbsp;|&nbsp;&nbsp;<a
+		href="screens.html?pic=1">Next</a></b>&nbsp;&nbsp;
+		&nbsp;&nbsp;|<b>&nbsp;&nbsp;<a href="javascript:window.close()">Close Window</a></b></font></td>
+		<td width=70>&nbsp;</td>
+		</tr>
+	</table>
+	</td>
+	<td></td>
+	</tr>
+</table>
+
+<script>
+(function() {
+  const NUMS = [1,2,3,4,5,6,7,10,12,16,17,18,19,20,21];
+  const PREFIX = "screens/";
+  const STEM = "screen";
+  const PAD = 2;
+  const FILE = "screens.html";
+  const q = new URLSearchParams(location.search);
+  let pic = parseInt(q.get('pic') || '1', 10);
+  if (isNaN(pic) || !NUMS.includes(pic)) pic = NUMS[0];
+  const idx = NUMS.indexOf(pic);
+  const prev = NUMS[(idx - 1 + NUMS.length) % NUMS.length];
+  const next = NUMS[(idx + 1) % NUMS.length];
+  const num = String(pic).padStart(PAD, '0');
+  document.addEventListener('DOMContentLoaded', function() {
+    const big = document.querySelector('img[width="640"][height="480"]');
+    if (big) big.src = PREFIX + STEM + num + '.jpg';
+    document.querySelectorAll('a').forEach(function(a) {
+      const m = a.getAttribute('href') || '';
+      if (m.includes('?pic=')) {
+        if (m.includes('?pic=-') || m.includes('Prev')) a.href = FILE + '?pic=' + prev;
+        else a.href = FILE + '?pic=' + next;
+      }
+    });
+    // also catch the rewritten arenas/screens links (Prev href has -1 etc.)
+    const links = document.querySelectorAll('a[href*="' + FILE + '?pic="]');
+    if (links.length >= 2) {
+      links[0].href = FILE + '?pic=' + prev;
+      links[1].href = FILE + '?pic=' + next;
+    }
+    // Update "[ Screen N of M ]" caption
+    document.querySelectorAll('font.pho').forEach(function(el) {
+      const txt = el.firstChild;
+      if (txt && /Screen.*of/.test(el.textContent)) {
+        el.innerHTML = el.innerHTML.replace(
+          /\[ Screen[^\]]*of\s+\d+ \]/,
+          '[ ' + (PREFIX === 'screens/' ? 'Screen' : 'Arena') + ' ' + (idx + 1) + ' of ' + NUMS.length + ' ]'
+        );
+      }
+    });
+  });
+})();
+</script>
+</BODY>
+</HTML>

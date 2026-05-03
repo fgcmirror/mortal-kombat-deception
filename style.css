@@ -1,0 +1,40 @@
+.rest {
+font-family: arial, helvetica, verdana, sans-serif;
+font-size: 11px;
+font-style: normal;
+line-height: 13px;
+color: #ff0000 }
+
+.legal {
+font-family: tahoma, arial, verana, sans-serif;
+font-size: 9px;
+font-style: normal;
+line-height: 11px;
+color: #c95113 }
+
+.formclass {
+BORDER-TOP: #cc0000 1pt solid;
+BORDER-LEFT: #cc0000 1pt solid;
+BORDER-RIGHT: #cc0000 1pt solid;
+BORDER-BOTTOM: #cc0000 1pt solid;
+background-color:#660000;
+width:173px;
+height:18px;
+font-family: arial, tahoma, verdana, sans-serif;
+font-size:11px;
+color:#ff9933 }
+
+A.clik:link { text-decoration: none; font-weight: normal; color: #F5C760}
+A.clik:visited { text-decoration: none; font-weight: normal; color: #F5C760}
+A.clik:active { text-decoration: underline; font-weight: normal; color: #ffff66}
+A.clik:hover { text-decoration: underline; font-weight: normal; color: #ffff66}
+
+A.pod9:link { text-decoration: none; color: #999999}
+A.pod9:visited { text-decoration: none; color: #999999}
+A.pod9:active { text-decoration: none; color: #ffffff}
+A.pod9:hover { text-decoration: none; color: #ffffff}
+
+A.restl:link { text-decoration: none; color: #ffcc00}
+A.restl:visited { text-decoration: none; color: #ffcc00}
+A.restl:active { text-decoration: none; color: #ffffff}
+A.restl:hover { text-decoration: none; color: #ffffff}

@@ -1,0 +1,352 @@
+--2026-05-03 02:50:33--  https://web.archive.org/web/20050827182839id_/http://www.mkdeception.com/
+Resolving web.archive.org (web.archive.org)... 207.241.237.3
+Connecting to web.archive.org (web.archive.org)|207.241.237.3|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [text/html]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/index.html’
+
+     0K .......... ..                                          1.18G=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-05-03 02:50:34 (1.18 GB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/index.html’ saved [12697]
+
+--2026-05-03 02:50:34--  https://web.archive.org/web/20050827182839id_/http://www.mkdeception.com/style.css
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20050205160559id_/http://mkdeception.com/style.css [following]
+--2026-05-03 02:50:35--  https://web.archive.org/web/20050205160559id_/http://mkdeception.com/style.css
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 1333 (1.3K) [text/css]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/style.css’
+
+     0K .                                                     100%  159M=0s
+
+2026-05-03 02:50:36 (159 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/style.css’ saved [1333/1333]
+
+--2026-05-03 02:50:36--  https://web.archive.org/SDC/dcs_tag.js
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20050827182839/http://www.mkdeception.com/SDC/dcs_tag.js [following]
+--2026-05-03 02:50:37--  https://web.archive.org/web/20050827182839/http://www.mkdeception.com/SDC/dcs_tag.js
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20060209222106/http://www.mkdeception.com/SDC/dcs_tag.js [following]
+--2026-05-03 02:50:38--  https://web.archive.org/web/20060209222106/http://www.mkdeception.com/SDC/dcs_tag.js
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [application/x-javascript]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/SDC/dcs_tag.js’
+
+     0K ....                                                    442M=0s
+
+2026-05-03 02:50:38 (442 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/SDC/dcs_tag.js’ saved [4638]
+
+--2026-05-03 02:50:38--  https://web.archive.org/SDC/multitrack.js
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20050827182839/http://www.mkdeception.com/SDC/multitrack.js [following]
+--2026-05-03 02:50:39--  https://web.archive.org/web/20050827182839/http://www.mkdeception.com/SDC/multitrack.js
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20060714023914/http://www.mkdeception.com/SDC/multitrack.js [following]
+--2026-05-03 02:50:40--  https://web.archive.org/web/20060714023914/http://www.mkdeception.com/SDC/multitrack.js
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [application/x-javascript]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/SDC/multitrack.js’
+
+     0K .                                                       364M=0s
+
+2026-05-03 02:50:43 (364 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/SDC/multitrack.js’ saved [1907]
+
+--2026-05-03 02:50:43--  https://web.archive.org/web/20050827182839id_/http://www.mkdeception.com/media/agegate_bg.jpg
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20070613043800id_/http://www.mkdeception.com/media/agegate_bg.jpg [following]
+--2026-05-03 02:50:44--  https://web.archive.org/web/20070613043800id_/http://www.mkdeception.com/media/agegate_bg.jpg
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 78617 (77K) [image/jpeg]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/media/agegate_bg.jpg’
+
+     0K .......... .......... .......... .......... .......... 65%  324K 0s
+    50K .......... .......... ......                          100% 6.39M=0.2s
+
+2026-05-03 02:50:45 (485 KB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/media/agegate_bg.jpg’ saved [78617/78617]
+
+--2026-05-03 02:50:45--  https://web.archive.org/web/20050827182839id_/http://www.mkdeception.com/media/blank.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20050611034606id_/http://www.mkdeception.com/media/blank.gif [following]
+--2026-05-03 02:50:47--  https://web.archive.org/web/20050611034606id_/http://www.mkdeception.com/media/blank.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 43 [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/media/blank.gif’
+
+     0K                                                       100% 41.0M=0s
+
+2026-05-03 02:50:47 (41.0 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/media/blank.gif’ saved [43/43]
+
+--2026-05-03 02:50:47--  https://web.archive.org/web/20050827182839id_/http://www.mkdeception.com/media/enterage.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20050611034606id_/http://www.mkdeception.com/media/enterage.gif [following]
+--2026-05-03 02:50:48--  https://web.archive.org/web/20050611034606id_/http://www.mkdeception.com/media/enterage.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 703 [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/media/enterage.gif’
+
+     0K                                                       100% 74.5M=0s
+
+2026-05-03 02:50:49 (74.5 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/media/enterage.gif’ saved [703/703]
+
+--2026-05-03 02:50:49--  https://web.archive.org/web/20050827182839id_/http://www.mkdeception.com/media/enter.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20060714023949id_/http://www.mkdeception.com/media/enter.gif [following]
+--2026-05-03 02:50:51--  https://web.archive.org/web/20060714023949id_/http://www.mkdeception.com/media/enter.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 999 [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/media/enter.gif’
+
+     0K                                                       100%  136M=0s
+
+2026-05-03 02:50:52 (136 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/media/enter.gif’ saved [999/999]
+
+--2026-05-03 02:50:52--  https://web.archive.org/web/20050827182839id_/http://www.mkdeception.com/media/legal_awards.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20060112080928id_/http://www.mkdeception.com/media/legal_awards.gif [following]
+--2026-05-03 02:50:53--  https://web.archive.org/web/20060112080928id_/http://www.mkdeception.com/media/legal_awards.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 12770 (12K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/media/legal_awards.gif’
+
+     0K .......... ..                                         100% 3.96G=0s
+
+2026-05-03 02:50:53 (3.96 GB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/media/legal_awards.gif’ saved [12770/12770]
+
+--2026-05-03 02:50:54--  https://web.archive.org/web/20050827182839id_/http://www.mkdeception.com/confirm.php?url=http://www.scea.com
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20051103124805id_/http://www.mkdeception.com/confirm.php?url=http://www.scea.com [following]
+--2026-05-03 02:50:55--  https://web.archive.org/web/20051103124805id_/http://www.mkdeception.com/confirm.php?url=http://www.scea.com
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [text/html]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/confirm.php?url=http:%2F%2Fwww.scea.com’
+
+     0K .....                                                  1.11G=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-05-03 02:50:55 (1.11 GB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/confirm.php?url=http:%2F%2Fwww.scea.com’ saved [5981]
+
+--2026-05-03 02:50:56--  https://web.archive.org/web/20050827182839id_/http://www.mkdeception.com/media/legal_psf.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20050413073019id_/http://www.mkdeception.com/media/legal_psf.gif [following]
+--2026-05-03 02:50:57--  https://web.archive.org/web/20050413073019id_/http://www.mkdeception.com/media/legal_psf.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 753 [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/media/legal_psf.gif’
+
+     0K                                                       100%  120M=0s
+
+2026-05-03 02:50:59 (120 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/media/legal_psf.gif’ saved [753/753]
+
+--2026-05-03 02:51:00--  https://web.archive.org/web/20050827182839id_/http://www.mkdeception.com/confirm.php?url=http://www.playstation.com
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20051103140716id_/http://www.mkdeception.com/confirm.php?url=http://www.playstation.com [following]
+--2026-05-03 02:51:01--  https://web.archive.org/web/20051103140716id_/http://www.mkdeception.com/confirm.php?url=http://www.playstation.com
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [text/html]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/confirm.php?url=http:%2F%2Fwww.playstation.com’
+
+     0K .....                                                   952M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-05-03 02:51:03 (952 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/confirm.php?url=http:%2F%2Fwww.playstation.com’ saved [5988]
+
+--2026-05-03 02:51:04--  https://web.archive.org/web/20050827182839id_/http://www.mkdeception.com/media/legal_ps2.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20050413073019id_/http://www.mkdeception.com/media/legal_ps2.gif [following]
+--2026-05-03 02:51:05--  https://web.archive.org/web/20050413073019id_/http://www.mkdeception.com/media/legal_ps2.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 1014 [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/media/legal_ps2.gif’
+
+     0K                                                       100%  138M=0s
+
+2026-05-03 02:51:05 (138 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/media/legal_ps2.gif’ saved [1014/1014]
+
+--2026-05-03 02:51:06--  https://web.archive.org/web/20050827182839id_/http://www.mkdeception.com/media/legal_pso.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20060112082351id_/http://www.mkdeception.com/media/legal_pso.gif [following]
+--2026-05-03 02:51:06--  https://web.archive.org/web/20060112082351id_/http://www.mkdeception.com/media/legal_pso.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 1884 (1.8K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/media/legal_pso.gif’
+
+     0K .                                                     100%  128M=0s
+
+2026-05-03 02:51:07 (128 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/media/legal_pso.gif’ saved [1884/1884]
+
+--2026-05-03 02:51:07--  https://web.archive.org/web/20050827182839id_/http://www.mkdeception.com/confirm.php?url=http://www.xbox.com
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20051103140602id_/http://www.mkdeception.com/confirm.php?url=http://www.xbox.com [following]
+--2026-05-03 02:51:08--  https://web.archive.org/web/20051103140602id_/http://www.mkdeception.com/confirm.php?url=http://www.xbox.com
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [text/html]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/confirm.php?url=http:%2F%2Fwww.xbox.com’
+
+     0K .....                                                   439M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-05-03 02:51:09 (439 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/confirm.php?url=http:%2F%2Fwww.xbox.com’ saved [5981]
+
+--2026-05-03 02:51:09--  https://web.archive.org/web/20050827182839id_/http://www.mkdeception.com/media/legal_xbx.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20060112072705id_/http://www.mkdeception.com/media/legal_xbx.gif [following]
+--2026-05-03 02:51:10--  https://web.archive.org/web/20060112072705id_/http://www.mkdeception.com/media/legal_xbx.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 968 [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/media/legal_xbx.gif’
+
+     0K                                                       100%  115M=0s
+
+2026-05-03 02:51:10 (115 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/media/legal_xbx.gif’ saved [968/968]
+
+--2026-05-03 02:51:11--  https://web.archive.org/web/20050827182839id_/http://www.mkdeception.com/confirm.php?url=http://www.nintendo.com
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20051103123832id_/http://www.mkdeception.com/confirm.php?url=http://www.nintendo.com [following]
+--2026-05-03 02:51:12--  https://web.archive.org/web/20051103123832id_/http://www.mkdeception.com/confirm.php?url=http://www.nintendo.com
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [text/html]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/confirm.php?url=http:%2F%2Fwww.nintendo.com’
+
+     0K .....                                                   381M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-05-03 02:51:12 (381 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/confirm.php?url=http:%2F%2Fwww.nintendo.com’ saved [5985]
+
+--2026-05-03 02:51:13--  https://web.archive.org/web/20050827182839id_/http://www.mkdeception.com/media/legal_ngc.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20060112083534id_/http://www.mkdeception.com/media/legal_ngc.gif [following]
+--2026-05-03 02:51:13--  https://web.archive.org/web/20060112083534id_/http://www.mkdeception.com/media/legal_ngc.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 1408 (1.4K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/media/legal_ngc.gif’
+
+     0K .                                                     100%  168M=0s
+
+2026-05-03 02:51:15 (168 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/media/legal_ngc.gif’ saved [1408/1408]
+
+--2026-05-03 02:51:15--  https://web.archive.org/web/20050827182839id_/http://www.mkdeception.com/media/legal_mid.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20050413073018id_/http://www.mkdeception.com/media/legal_mid.gif [following]
+--2026-05-03 02:51:16--  https://web.archive.org/web/20050413073018id_/http://www.mkdeception.com/media/legal_mid.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 1301 (1.3K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/media/legal_mid.gif’
+
+     0K .                                                     100%  155M=0s
+
+2026-05-03 02:51:17 (155 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/media/legal_mid.gif’ saved [1301/1301]
+
+--2026-05-03 02:51:17--  https://web.archive.org/web/20050827182839id_/http://www.mkdeception.com/confirm.php?url=http://www.gamespy.com
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20051103124020id_/http://www.mkdeception.com/confirm.php?url=http://www.gamespy.com [following]
+--2026-05-03 02:51:18--  https://web.archive.org/web/20051103124020id_/http://www.mkdeception.com/confirm.php?url=http://www.gamespy.com
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [text/html]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/confirm.php?url=http:%2F%2Fwww.gamespy.com’
+
+     0K .....                                                   248M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-05-03 02:51:19 (248 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/confirm.php?url=http:%2F%2Fwww.gamespy.com’ saved [5984]
+
+--2026-05-03 02:51:19--  https://web.archive.org/web/20050827182839id_/http://www.mkdeception.com/media/legal_gspy.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20060112083137id_/http://www.mkdeception.com/media/legal_gspy.gif [following]
+--2026-05-03 02:51:20--  https://web.archive.org/web/20060112083137id_/http://www.mkdeception.com/media/legal_gspy.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 1550 (1.5K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/media/legal_gspy.gif’
+
+     0K .                                                     100%  134M=0s
+
+2026-05-03 02:51:20 (134 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/media/legal_gspy.gif’ saved [1550/1550]
+
+--2026-05-03 02:51:21--  https://web.archive.org/web/20050827182839id_/http://www.mkdeception.com/media/legal_priv.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20060112075725id_/http://www.mkdeception.com/media/legal_priv.gif [following]
+--2026-05-03 02:51:22--  https://web.archive.org/web/20060112075725id_/http://www.mkdeception.com/media/legal_priv.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 2785 (2.7K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/media/legal_priv.gif’
+
+     0K ..                                                    100%  664M=0s
+
+2026-05-03 02:51:22 (664 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/media/legal_priv.gif’ saved [2785/2785]
+
+--2026-05-03 02:51:23--  https://web.archive.org/web/20050827182839id_/http://www.mkdeception.com/confirm.php?url=http://www.pod9.com
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20051103125229id_/http://www.mkdeception.com/confirm.php?url=http://www.pod9.com [following]
+--2026-05-03 02:51:23--  https://web.archive.org/web/20051103125229id_/http://www.mkdeception.com/confirm.php?url=http://www.pod9.com
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [text/html]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/confirm.php?url=http:%2F%2Fwww.pod9.com’
+
+     0K .....                                                  1.39G=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-05-03 02:51:24 (1.39 GB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/confirm.php?url=http:%2F%2Fwww.pod9.com’ saved [5981]
+
+--2026-05-03 02:51:24--  https://web.archive.org/web/20050827182839id_/http://www.mkdeception.com/media/pod9.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20060112074815id_/http://www.mkdeception.com/media/pod9.gif [following]
+--2026-05-03 02:51:25--  https://web.archive.org/web/20060112074815id_/http://www.mkdeception.com/media/pod9.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 1235 (1.2K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/media/pod9.gif’
+
+     0K .                                                     100%  589M=0s
+
+2026-05-03 02:51:26 (589 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/mortal-kombat-deception/.cache/wget/web.archive.org/web/20050827182839id_/http:/www.mkdeception.com/media/pod9.gif’ saved [1235/1235]
+
+FINISHED --2026-05-03 02:51:26--
+Total wall clock time: 52s
+Downloaded: 24 files, 159K in 0.2s (1002 KB/s)

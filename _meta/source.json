@@ -1,0 +1,54 @@
+{
+  "slug": "mortal-kombat-deception",
+  "title": "Mortal Kombat: Deception",
+  "original_url": "http://www.mkdeception.com/",
+  "original_host": "www.mkdeception.com",
+  "original_scope": "/",
+  "capture_mode": "wayback",
+  "primary_snapshot": "20050827182839",
+  "primary_snapshot_url": "https://web.archive.org/web/20050827182839id_/http://www.mkdeception.com/",
+  "live_fetched_at": null,
+  "complementary_snapshots": [
+    {
+      "ts": "20060209222106",
+      "asset": "SDC/dcs_tag.js"
+    },
+    {
+      "ts": "20040831060746",
+      "asset": "include/dcs_tag.js"
+    },
+    {
+      "ts": "20040831053942",
+      "asset": "include/multitrack.js"
+    },
+    {
+      "ts": "20140102004942",
+      "asset": "media/videos320_bg.jpg"
+    },
+    {
+      "ts": "20050411081203",
+      "asset": "mkdchess_puzzle.swf"
+    }
+  ],
+  "missing_assets": [
+    "media/order_header.jpg",
+    "media/order_header2.jpg",
+    "media/order_hyper.jpg",
+    "media/order_platformdiv.jpg",
+    "media/xclusive_bar-foot.jpg",
+    "media/xclusive_baraka.jpg",
+    "media/xclusive_mileena.jpg",
+    "media/xclusive_ps2links.jpg",
+    "media/xclusive_rai-foot.jpg",
+    "media/xclusive_raiden.jpg",
+    "media/xclusive_scorpion.jpg",
+    "media/xclusive_subzero.jpg",
+    "media/xclusive_xbxlinks.jpg"
+  ],
+  "captured_at": "2026-05-03T00:51:26.156804Z",
+  "tool": "wget",
+  "notes": "",
+  "substituted_assets": {
+    "media/videos360_bg.jpg": "fallback to media/videos320_bg.jpg (videos360_bg.jpg never archived)"
+  }
+}
